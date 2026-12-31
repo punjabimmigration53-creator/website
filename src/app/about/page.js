@@ -28,7 +28,7 @@ const TEAM = [
   { name: 'Manpreet Singh Sidhu', role: 'Managing Director', img: '/team/manpreet-singh-sidhu.webp' },
   { name: 'Randeep Singh', role: '', img: '' },
   { name: 'Rupinder Kaur', role: '', img: '/team/rupinder-kaur.webp' },
-  { name: 'Manroopbir Sidhu', role: '', img: '' },
+  { name: 'Manroopbir Sidhu', role: '', img: '/team/manroopbir-sidhu.webp' },
 ];
 
 const initials = (name) =>
