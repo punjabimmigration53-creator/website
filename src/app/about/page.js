@@ -28,6 +28,7 @@ const TEAM = [
   { name: 'Manpreet Singh Sidhu', role: 'Managing Director', img: '/team/manpreet-singh-sidhu.webp' },
   { name: 'Randeep Singh', role: '', img: '' },
   { name: 'Rupinder Kaur', role: '', img: '/team/rupinder-kaur.webp' },
+  { name: 'Manroopbir Sidhu', role: '', img: '' },
 ];
 
 const initials = (name) =>
@@ -96,7 +97,7 @@ export default function About() {
             <p className="lp-eyebrow">The leadership</p>
             <h2>Meet the <em>visionaries.</em></h2>
           </div>
-          <div className="pg-grid c3">
+          <div className="pg-grid c4">
             {TEAM.map((m, i) => (
               <figure className="pg-team" key={m.name} data-reveal style={{ '--d': `${i * 70}ms` }}>
                 {m.img ? (

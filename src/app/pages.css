@@ -178,6 +178,7 @@
 @media (max-width: 1024px) {
   .pg-grid.c4, .pg-posts { grid-template-columns: repeat(3, 1fr); }
   .pg-grid.c3 { grid-template-columns: repeat(2, 1fr); }
+  .pg-grid.c4:has(> .pg-team) { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 900px) {
   .pg-split, .pg-contact { grid-template-columns: 1fr; }
