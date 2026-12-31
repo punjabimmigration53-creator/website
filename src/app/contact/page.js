@@ -12,7 +12,7 @@ const INFO = [
   { href: 'https://wa.me/919507795077', icon: 'fa-brands fa-whatsapp', label: 'WhatsApp', value: 'Chat with us now', ext: true },
   { href: 'mailto:Contact@punjabimmigration.in', icon: 'fa-solid fa-envelope', label: 'Email', value: 'Contact@punjabimmigration.in', wide: true },
   { href: 'https://maps.app.goo.gl/WvAxSBdg4UoBbz2i7', icon: 'fa-solid fa-location-dot', label: 'Office 1 · B Block', value: 'SCO 53, B Block, Ranjit Avenue, Amritsar', ext: true },
-  { href: 'https://www.google.com/maps/dir/?api=1&destination=31.6552116,74.8560761', icon: 'fa-solid fa-building', label: 'Office 2 · D Block', value: 'SCO 19, D Block, Ranjit Avenue, Amritsar', ext: true },
+  { href: 'https://www.google.com/maps/dir/?api=1&destination=31.6553207,74.8573791', icon: 'fa-solid fa-building', label: 'Office 2 · D Block', value: 'SCO 19, D Block, Ranjit Avenue, Amritsar', ext: true },
 ];
 
 const OFFICES = [
@@ -25,8 +25,8 @@ const OFFICES = [
   {
     name: 'Office 2 · D Block',
     address: 'SCO 19, D Block, Ranjit Avenue, Amritsar',
-    link: 'https://www.google.com/maps/dir/?api=1&destination=31.6552116,74.8560761',
-    embed: 'https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d849.0548968284343!2d74.85607614337144!3d31.655211599999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sPunjab%20Immigration!5e0!3m2!1sen!2sin!4v1794775737105!5m2!1sen!2sin',
+    link: 'https://www.google.com/maps/dir/?api=1&destination=31.6553207,74.8573791',
+    embed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1700!2d74.8573791!3d31.6553207!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919651bd04cb0ef%3A0x56ccd775838b356f!2sPunjab%20Immigration!5e0!3m2!1sen!2sin!4v1798720000000!5m2!1sen!2sin',
   },
 ];
 

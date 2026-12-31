@@ -4,6 +4,8 @@ import { breadcrumbLd } from '@/lib/site';
 
 /* Shared hero for inner pages. `accent` is the serif-italic gold word(s). */
 export default function PageHero({ eyebrow, title, accent, desc, crumbs = [], img, children }) {
+  // skip the small label when the breadcrumb already says the same thing
+  const showEyebrow = eyebrow && eyebrow.toLowerCase() !== crumbs.at(-1)?.label.toLowerCase();
   return (
     <section className={`pg-hero ${img ? 'has-img' : ''}`}>
       {crumbs.length > 0 && <JsonLd data={breadcrumbLd(crumbs)} />}
@@ -18,7 +20,7 @@ export default function PageHero({ eyebrow, title, accent, desc, crumbs = [], im
             </span>
           ))}
         </nav>
-        {eyebrow && <p className="lp-eyebrow lp-in" style={{ '--d': '40ms' }}>{eyebrow}</p>}
+        {showEyebrow && <p className="lp-eyebrow lp-in" style={{ '--d': '40ms' }}>{eyebrow}</p>}
         <h1 className="lp-in" style={{ '--d': '80ms' }}>
           {title} {accent && <em>{accent}</em>}
         </h1>

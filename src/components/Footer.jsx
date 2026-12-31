@@ -64,7 +64,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://www.google.com/maps/dir/?api=1&destination=31.6552116,74.8560761" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.google.com/maps/dir/?api=1&destination=31.6553207,74.8573791" target="_blank" rel="noopener noreferrer">
                   <i className="fa-solid fa-location-dot"></i> SCO 19, D Block, Ranjit Avenue, Amritsar
                 </a>
               </li>
