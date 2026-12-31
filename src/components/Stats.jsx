@@ -5,12 +5,12 @@ import { useEffect, useRef, useState } from 'react';
 const DEFAULT = [
   { to: 2500, suffix: '+', label: 'Visas granted' },
   { to: 98, suffix: '%', label: 'Success rate' },
-  { to: 10, suffix: '+', label: 'Years experience' },
+  { to: 5, suffix: '', label: 'Years experience' },
   { to: 15, suffix: '+', label: 'Countries' },
 ];
 
 function Stat({ to, suffix, label }) {
-  const [n, setN] = useState(0);
+  const [n, setN] = useState(to);
   const ref = useRef(null);
   useEffect(() => {
     const el = ref.current;

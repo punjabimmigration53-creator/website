@@ -29,14 +29,14 @@
       {
         "number": "01",
         "icon": "fa-solid fa-graduation-cap",
-        "title": "Study Visa (SDS)",
-        "desc": "The Student Direct Stream (SDS) offers a streamlined process for students from select countries to get a study permit faster for designated learning institutions."
+        "title": "Study Permit",
+        "desc": "For full-time study at a designated learning institution (DLI). The faster SDS route has closed, so every student now applies through the regular study permit process."
       },
       {
         "number": "02",
         "icon": "fa-solid fa-briefcase",
         "title": "Work Permits",
-        "desc": "From LMIA-based closed work permits to Spousal Open Work Permits (SOWP), we navigate the complexities of working legally in Canada."
+        "desc": "From LMIA-based work permits to open work permits for eligible spouses, we check which route you qualify for before you apply."
       },
       {
         "number": "03",
@@ -59,7 +59,7 @@
     "whyTitle": "WHY CHOOSE THE UK?",
     "whySubtitle": "A Tradition of Excellence",
     "whyDesc1": "The United Kingdom offers a unique blend of rich history and modern innovation. Its universities are legendary, and its cities are global hubs for finance, tech, and the creative arts.",
-    "whyDesc2": "With the new Graduate Route visa, international students can now stay and work (or look for work) for up to two years after completing their degree, making it one of the most attractive destinations today.",
+    "whyDesc2": "With the Graduate visa, international students can stay and work, or look for work, after completing their degree: 18 months if they apply on or after 1 January 2027, or 3 years with a PhD.",
     "whyCards": [
       {
         "icon": "fa-solid fa-landmark",
@@ -69,7 +69,7 @@
       {
         "icon": "fa-solid fa-briefcase",
         "title": "Graduate Route (PSW)",
-        "desc": "Stay and work in the UK for 2 years post-graduation (3 years for PhD)."
+        "desc": "Stay and work in the UK for 18 months after graduating (3 years for a PhD) if you apply from 1 January 2027."
       },
       {
         "icon": "fa-solid fa-globe",
@@ -89,7 +89,7 @@
         "number": "02",
         "icon": "fa-solid fa-user-graduate",
         "title": "Graduate Visa (PSW)",
-        "desc": "Stay in the UK and work, or look for work, for 2 years after graduating from a recognized UK degree program."
+        "desc": "Stay in the UK and work, or look for work, for 18 months after an eligible UK course (applications from 1 January 2027)."
       },
       {
         "number": "03",

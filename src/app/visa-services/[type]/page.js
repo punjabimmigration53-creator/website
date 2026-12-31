@@ -6,6 +6,8 @@ import Stats from '@/components/Stats';
 import FinalCta from '@/components/FinalCta';
 import FaqItem from '@/components/FaqItem';
 import JsonLd from '@/components/JsonLd';
+import Guide from '@/components/Guide';
+import { GUIDES } from '@/data/guides';
 import { pageMeta, faqLd, clip } from '@/lib/site';
 
 export function generateStaticParams() {
@@ -237,6 +239,7 @@ export default async function VisaDetailPage({ params }) {
         </>
       )}
 
+      <Guide guide={GUIDES[type]} />
       <Stats />
       <FinalCta title={`Ready to start your ${data.title.toLowerCase()}`} accent="application?" />
     </main>

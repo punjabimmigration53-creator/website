@@ -3,6 +3,8 @@ import countriesData from '@/data/countries.json';
 import PageHero from '@/components/PageHero';
 import Stats from '@/components/Stats';
 import FinalCta from '@/components/FinalCta';
+import Guide from '@/components/Guide';
+import { GUIDES } from '@/data/guides';
 import { pageMeta, clip } from '@/lib/site';
 
 export function generateStaticParams() {
@@ -81,9 +83,8 @@ export default async function CountryPage({ params }) {
         </div>
       </section>
 
-      <div style={{ paddingTop: 'clamp(72px, 9vw, 112px)' }}>
-        <Stats />
-      </div>
+      <Guide guide={GUIDES[country]} />
+      <Stats />
       <FinalCta title={`Planning your move to ${data.title}`} accent="soon?" />
     </main>
   );

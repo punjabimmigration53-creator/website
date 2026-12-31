@@ -30,8 +30,8 @@
     "typesSubtitle": "Find Your Pathway",
     "typesImage": "/work-pg.png",
     "typesItems": [
-      { "icon": "fa-solid fa-briefcase", "title": "Skilled Worker Visa", "desc": "For those with a job offer from an approved employer (LMIA, TSS, etc.)." },
-      { "icon": "fa-solid fa-users", "title": "Spousal Open Permit", "desc": "Allows spouses of students or workers to work for any employer." },
+      { "icon": "fa-solid fa-briefcase", "title": "Skilled Worker Visa", "desc": "For those with a job offer from an approved employer, such as an LMIA-backed job in Canada or a licensed sponsor in the UK." },
+      { "icon": "fa-solid fa-users", "title": "Spouse Work Permit", "desc": "For eligible spouses of some students and workers. Not everyone qualifies, so we check the current rules first." },
       { "icon": "fa-solid fa-graduation-cap", "title": "Post-Study Work", "desc": "For recent graduates (PGWP, Graduate Route) to gain experience." }
     ],
     "checklistTitle": "Do You Qualify?",

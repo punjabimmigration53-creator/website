@@ -8,6 +8,7 @@ const LINKS = [
   { href: '/visa-services', label: 'Visa Services' },
   { href: '/destinations', label: 'Destinations' },
   { href: '/happy-customers', label: 'Success Stories' },
+  { href: '/blog', label: 'Blog' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ];

@@ -38,8 +38,8 @@ const APPROVALS = [
 ];
 
 const DESTS = [
-  { href: '/destinations/canada', name: 'Canada', code: 'CA', time: '3–4 months', img: '/canada.png', tags: ['SDS stream', 'PGWP', 'Clear PR path'], text: 'High quality of life and the clearest route from study to permanent residency.' },
-  { href: '/destinations/uk', name: 'United Kingdom', short: 'the UK', code: 'UK', time: 'Fast track', img: '/uk.webp', tags: ['2-yr Graduate Route', "1-yr master's"], text: "World-class universities and short, career-focused master's programmes." },
+  { href: '/destinations/canada', name: 'Canada', code: 'CA', time: '3–4 months', img: '/canada.png', tags: ['Study permit', 'PGWP', 'Clear PR path'], text: 'High quality of life and the clearest route from study to permanent residency.' },
+  { href: '/destinations/uk', name: 'United Kingdom', short: 'the UK', code: 'UK', time: 'Fast track', img: '/uk.webp', tags: ['18-month Graduate visa', "1-yr master's"], text: "World-class universities and short, career-focused master's programmes." },
   { href: '/destinations/australia', name: 'Australia', code: 'AU', time: 'Points based', img: '/australia.webp', tags: ['High wages', 'Skilled migration'], text: 'A great lifestyle and strong demand in skilled trades, healthcare and engineering.' },
   { href: '/destinations/us', name: 'USA & Europe', short: 'USA & Europe', code: 'US · EU', time: 'Varies', img: '/usa.webp', tags: ['F1 student', 'B1/B2', 'Schengen'], text: 'Ivy League study in the USA to the culture and travel of the Schengen zone.' },
 ];

@@ -9,13 +9,6 @@ export const metadata = pageMeta({
   path: '/about',
 });
 
-const STATS = [
-  { to: 5, suffix: '', label: 'Years experience' },
-  { to: 2000, suffix: '+', label: 'Visas granted' },
-  { to: 15, suffix: '', label: 'Countries' },
-  { to: 98, suffix: '%', label: 'Success rate' },
-];
-
 const VALUES = [
   { icon: 'fa-solid fa-handshake', title: 'Absolute integrity', text: 'We tell you what you need to hear, not just what you want to hear. Honest profiling is the foundation of our high success rate.' },
   { icon: 'fa-solid fa-users-viewfinder', title: 'Personalised focus', text: 'You are not a file number. We build a customised roadmap for every student based on their academic history and career dreams.' },
@@ -46,7 +39,7 @@ export default function About() {
       />
 
       <div style={{ paddingTop: 'clamp(56px, 7vw, 88px)' }}>
-        <Stats items={STATS} />
+        <Stats />
       </div>
 
       <section className="lp-section" style={{ paddingTop: 0 }}>
