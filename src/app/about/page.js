@@ -26,7 +26,7 @@ const VALUES = [
 // To add a role: fill in role. Cards without a photo show the person's initials.
 const TEAM = [
   { name: 'Manpreet Singh Sidhu', role: 'Managing Director', img: '/team/manpreet-singh-sidhu.webp' },
-  { name: 'Randeep Singh', role: '', img: '' },
+  { name: 'Randeep Singh', role: '', img: '/team/randeep-singh.webp' },
   { name: 'Rupinder Kaur', role: '', img: '/team/rupinder-kaur.webp' },
   { name: 'Manroopbir Sidhu', role: '', img: '/team/manroopbir-sidhu.webp' },
 ];
