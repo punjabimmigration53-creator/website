@@ -1,5 +1,5 @@
 // Single source of truth for SEO. Change SITE_URL if the live domain differs.
-export const SITE_URL = 'https://punjabimmigration.in';
+export const SITE_URL = 'https://www.punjabimmigration.in';
 export const SITE_NAME = 'Punjab Immigration';
 export const PHONE = '+919507795077';
 export const OG_IMAGE = '/img/office-client.webp';

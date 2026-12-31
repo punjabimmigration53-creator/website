@@ -5,5 +5,77 @@
       "source": "/googlef1352eb43a18ccfb.html",
       "destination": "/googlef1352eb43a18ccfb"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/destinations.html",
+      "destination": "/destinations",
+      "permanent": true
+    },
+    {
+      "source": "/happy-customers.html",
+      "destination": "/happy-customers",
+      "permanent": true
+    },
+    {
+      "source": "/visa-services.html",
+      "destination": "/visa-services",
+      "permanent": true
+    },
+    {
+      "source": "/study-visa.html",
+      "destination": "/visa-services/study-visa",
+      "permanent": true
+    },
+    {
+      "source": "/work-visa.html",
+      "destination": "/visa-services/work-visa",
+      "permanent": true
+    },
+    {
+      "source": "/pr-visa.html",
+      "destination": "/visa-services/pr-visa",
+      "permanent": true
+    },
+    {
+      "source": "/visitor-visa.html",
+      "destination": "/visa-services/visitor-visa",
+      "permanent": true
+    },
+    {
+      "source": "/canada.html",
+      "destination": "/destinations/canada",
+      "permanent": true
+    },
+    {
+      "source": "/uk.html",
+      "destination": "/destinations/uk",
+      "permanent": true
+    },
+    {
+      "source": "/australia.html",
+      "destination": "/destinations/australia",
+      "permanent": true
+    },
+    {
+      "source": "/us.html",
+      "destination": "/destinations/us",
+      "permanent": true
+    }
   ]
 }
